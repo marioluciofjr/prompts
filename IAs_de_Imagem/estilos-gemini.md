@@ -14,6 +14,18 @@ tipografia: COLOQUE AQUI UMA COMBINAÇÃO DE DUAS FONTES GOOGLE
 Inclua nas instruções detalhes profissionais de spacing, corner radius, shadows, border width, components, grids e assets. Com boas práticas de UI, UX e CX.
 ```
 
+## Um estilo a partir de uma referência
+
+```
+## tarefa
+Crie um novo estilo a partir das instruções abaixo:
+nome: COLOQUE AQUI O NOME DO ESTILO
+ref: COLOQUE AQUI UM SITE OU UM ARQUIVO OU UMA IMAGEM QUE SERVIRÁ DE CONTEXTO
+
+## regras
+Inclua nas instruções detalhes profissionais de spacing, corner radius, shadows, border width, components, grids e assets. Com boas práticas de UI, UX e CX.
+```
+
 ## Mais de um estilo
 
 ```
