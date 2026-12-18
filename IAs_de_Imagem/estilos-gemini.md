@@ -25,7 +25,8 @@ cores: três cores que combinem com a referência e estejam no padrão 60-30-10,
 tipografia: duas fontes que combinem com a referência e estejam no padrão serifa + sem serifa.
 
 ## regras
-Inclua nas instruções detalhes profissionais de spacing, corner radius, shadows, border width, components, grids e assets. Com boas práticas de UI, UX e CX.
+- Inclua nas instruções detalhes profissionais de spacing, corner radius, shadows, border width, components, grids e assets. Com boas práticas de UI, UX e CX.
+- Inclua 10 imagens de referência que combinem com esse estilo.
 ```
 
 ## Mais de um estilo
