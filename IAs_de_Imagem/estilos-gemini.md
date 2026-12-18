@@ -21,6 +21,8 @@ Inclua nas instruções detalhes profissionais de spacing, corner radius, shadow
 Crie um novo estilo a partir das instruções abaixo:
 nome: COLOQUE AQUI O NOME DO ESTILO
 ref: COLOQUE AQUI UM SITE OU UM ARQUIVO OU UMA IMAGEM QUE SERVIRÁ DE CONTEXTO
+cores: três cores que combinem com a referência e estejam no padrão 60-30-10, tendo um nível de contraste AA e/ou AAA
+tipografia: duas fontes que combinem com a referência e estejam no padrão serifa + sem serifa.
 
 ## regras
 Inclua nas instruções detalhes profissionais de spacing, corner radius, shadows, border width, components, grids e assets. Com boas práticas de UI, UX e CX.
